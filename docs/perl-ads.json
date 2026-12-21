@@ -133,14 +133,6 @@
     "title": "The Weekly Challenge"
   },
   {
-    "description": "Vienna.pm",
-    "end": "2026-12-15",
-    "link": "https://underbar.cpan.io/episodes/12/",
-    "publisher": "the-underbar",
-    "start": "2026-11-18",
-    "title": "The Underbar, episode 12"
-  },
-  {
     "description": "Your Perl has a few new tricks",
     "link": "https://tips.perlhacks.com/",
     "publisher": "perlhacks",
